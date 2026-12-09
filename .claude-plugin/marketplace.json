@@ -1,0 +1,12 @@
+{
+  "name": "fallthere",
+  "owner": { "name": "Fibonacci Works", "url": "https://fallthere.com" },
+  "metadata": { "description": "Fallthere for Claude: your team's workspace, people and agents together." },
+  "plugins": [
+    {
+      "name": "fallthere",
+      "source": "./plugins/fallthere",
+      "description": "Connect Claude to Fallthere: read and work on your team's pages, tables, tasks, calendar and messages, with your own permissions."
+    }
+  ]
+}
