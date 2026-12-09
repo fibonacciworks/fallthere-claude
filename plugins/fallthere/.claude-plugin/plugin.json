@@ -2,9 +2,20 @@
   "name": "fallthere",
   "version": "0.1.0",
   "description": "Connect Claude to Fallthere: read and work on your team's pages, tables, tasks, calendar and messages, with your own permissions.",
-  "author": { "name": "Fibonacci Works", "url": "https://fallthere.com" },
+  "author": {
+    "name": "Fibonacci Works",
+    "url": "https://fallthere.com"
+  },
   "homepage": "https://fallthere.com",
   "repository": "https://github.com/fibonacciworks/fallthere-claude",
   "license": "MIT",
-  "keywords": ["fallthere", "workspace", "tasks", "calendar", "crm", "mcp"]
+  "keywords": [
+    "fallthere",
+    "workspace",
+    "tasks",
+    "calendar",
+    "crm",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://fallthere.com/en/privacy/"
 }
